@@ -9,7 +9,7 @@ namespace OOP_04.Classes
     {
         private string trackingCode;
         private string description;
-        private double weight;
+        private decimal weight;
         private decimal deliveryFee;
         private DeliveryAddress destination;
 
@@ -24,12 +24,12 @@ namespace OOP_04.Classes
             Destination = default;
         }
 
-        public Shipment(string trackingCode, string description, double weight, decimal deliveryFee, DeliveryAddress destination)
+        public Shipment(string trackingCode, string description, decimal weight, decimal deliveryFee, DeliveryAddress destination)
         {
             TrackingCode = trackingCode;
-            Description = description;
-            Weight = weight;
-            DeliveryFee = deliveryFee;
+            Description = "Unknown";
+            Weight = 1;
+            DeliveryFee = 50;
             this.Destination = destination;
         }
         #endregion
@@ -47,13 +47,13 @@ namespace OOP_04.Classes
             set
             {
                 if (string.IsNullOrWhiteSpace(value))
-                    Console.WriteLine("Invalid Destination");
+                    Console.WriteLine("Invalid Describtion");
                 else
                     description = value;
             }
         }
 
-        public double Weight
+        public decimal Weight
         {
             get { return weight; }
             set
@@ -92,7 +92,7 @@ namespace OOP_04.Classes
 
 
         #region Methods
-        public void updateWeight(double weight)
+        public void updateWeight(decimal weight)
         {
 
             Weight = weight;
@@ -100,7 +100,7 @@ namespace OOP_04.Classes
 
         }
 
-        public void updateWeight(double weight, double extraPacking)
+        public void updateWeight(decimal weight, decimal extraPacking)
         {
 
             Weight = weight + extraPacking;

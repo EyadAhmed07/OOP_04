@@ -93,11 +93,11 @@ namespace OOP_04
                     Console.WriteLine("Invalid Description");
                 }
 
-                double weight;
+                decimal weight;
                 while (true)
                 {
                     Console.Write("Weight: ");
-                    if (double.TryParse(Console.ReadLine(), out weight) && weight > 0)
+                    if (decimal.TryParse(Console.ReadLine(), out weight) && weight > 0)
                         break;
                     Console.WriteLine("Invalid Weight");
                 }

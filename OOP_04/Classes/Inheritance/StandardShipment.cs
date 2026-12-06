@@ -11,7 +11,7 @@ namespace OOP_04.Classes.Inheritance
 {
     internal class StandardShipment:Shipment,ITrackable, IInsurable
     {
-        public StandardShipment(string trackingcode, string description, double weight, decimal deliveryFee, DeliveryAddress destination) 
+        public StandardShipment(string trackingcode, string description, decimal weight, decimal deliveryFee, DeliveryAddress destination) 
             :base(trackingcode, description, weight, deliveryFee, destination)
         {
 
